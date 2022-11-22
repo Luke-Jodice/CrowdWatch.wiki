@@ -1,5 +1,6 @@
 # Welcome to the Inventory-System wiki!
 ## This Will be the Collective documentation of my thesis project ##
+### When the write up is complete, it will be placed here 
 #### It will consist of the different elements that will be used:
 * Ardino
 * Python
